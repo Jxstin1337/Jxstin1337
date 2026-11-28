@@ -1,8 +1,7 @@
 ### Hey, my name is Justin 👨‍💻
 
 - 24 years old living in Germany
-- head of [Glimy Client](https://glimyclient.com)
-- chief executive officer at [PrePlay Host](https://preplayhost.com)
+- CEO at [PrePlay Host](https://preplayhost.com) & [Glimy Client](https://glimyclient.com)
 - currently working as it consultant at [Quadrosoft GmbH](https://www.quadrosoft.de/)
 - active for [Bruch Studios](https://bruchstudios.de/), [TaskManager](https://tskmngr.com) and [Minecraft Snowid](https://www.instagram.com/mc_snowid/)
 
