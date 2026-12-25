@@ -1,9 +1,9 @@
 ### Hey, my name is Justin 👨‍💻
 
-- 24 years old living in Germany
-- CEO at [PrePlay Host](https://preplayhost.com) & [Glimy Client](https://glimyclient.com)
-- currently working as it consultant at [Quadrosoft GmbH](https://www.quadrosoft.de/)
-- active for [Bruch Studios](https://bruchstudios.de/), [TaskManager](https://tskmngr.com) and [Minecraft Snowid](https://www.instagram.com/mc_snowid/)
+- 24 years old living in Magdeburg, Germany
+- CEO at [PrePlay Host](https://preplayhost.com), [Glimy Client](https://glimyclient.com) & [Minecraft Snowid](https://www.instagram.com/mc_snowid/)
+- currently working as it & ai consultant at [quadrosoft GmbH](https://www.quadrosoft.de/)
+- former developer for [Bruch Studios](https://bruchstudios.de/), [TaskManager](https://tskmngr.com) & [TOOLBOX](https://randomtools.de/)
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jxstin1337&theme=algolia)
 
